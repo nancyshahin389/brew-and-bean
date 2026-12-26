@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew & Bean</title>
+   <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            ☕ Brew & Bean
+        </div>
+
+        <nav>
+
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact Us</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Home -->
+
+    <section class="home" id="home">
+
+        <div class="home-text">
+
+            <h1>
+                Fresh Coffee,
+                <span>Better Moments.</span>
+            </h1>
+
+            <p>
+                Crafted with passion, served with love.
+            </p>
+
+            <a href="#menu" class="button">
+                Explore Our Menu
+            </a>
+
+        </div>
+
+
+        <div class="home-image">
+
+            <img
+                src="img/images1.avif"
+                alt="Coffee"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- Menu -->
+
+    <section class="menu" id="menu">
+
+        <h2>Our Favorites</h2>
+
+        <p class="section-text">
+            Try our most popular coffee and desserts.
+        </p>
+
+
+        <div class="cards">
+
+
+            <!-- Card 1 -->
+
+            <div class="card">
+
+                <img
+                    src="img/imagecard1.avif"
+                    alt="Cappuccino"
+                >
+
+                <h3>Cappuccino</h3>
+
+                <p>
+                    Rich espresso with milk and foam.
+                </p>
+
+                <h4>$3.50</h4>
+
+                <button onclick="addToCart('Cappuccino')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Card 2 -->
+
+            <div class="card">
+
+                <img
+                    src="img/imagecard2.avif"
+                    alt="Caramel Latte"
+                >
+
+                <h3>Caramel Latte</h3>
+
+                <p>
+                    Smooth coffee with caramel and milk.
+                </p>
+
+                <h4>$4.00</h4>
+
+                <button onclick="addToCart('Caramel Latte')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Card 3 -->
+
+            <div class="card">
+
+                <img
+                    src="img/imagecard3.avif"
+                    alt="Iced Coffee"
+                >
+
+                <h3>Iced Coffee</h3>
+
+                <p>
+                    Cold and refreshing coffee.
+                </p>
+
+                <h4>$3.75</h4>
+
+                <button onclick="addToCart('Iced Coffee')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Card 4 -->
+
+            <div class="card">
+
+                <img
+                    src="img/imagecard4.avif"
+                    alt="Mocha"
+                >
+
+                <h3>Mocha</h3>
+
+                <p>
+                    Espresso with chocolate and milk.
+                </p>
+
+                <h4>$4.25</h4>
+
+                <button onclick="addToCart('Mocha')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Card 5 -->
+
+            <div class="card">
+
+                <img
+                    src="img/imagecard5.avif"
+                    alt="Croissant"
+                >
+
+                <h3>Croissant</h3>
+
+                <p>
+                    Fresh, buttery and delicious.
+                </p>
+
+                <h4>$3.00</h4>
+
+                <button onclick="addToCart('Croissant')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Card 6 -->
+
+            <div class="card">
+
+                <img
+                    src="img/imagecard6.avif"
+                    alt="Cheesecake"
+                >
+
+                <h3>Cheesecake</h3>
+
+                <p>
+                    Creamy and delicious cheesecake.
+                </p>
+
+                <h4>$4.00</h4>
+
+                <button onclick="addToCart('Cheesecake')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Special Offer -->
+
+    <section class="offer" id="offers">
+
+        <div>
+
+            <h2>Today's Special</h2>
+
+            <h3>Caramel Macchiato</h3>
+
+            <p>
+                Get 20% OFF on our special coffee today!
+            </p>
+
+            <button onclick="orderSpecial()">
+                Order Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <img
+                src="img/images2.avif"
+                alt="Coffee Shop"
+            >
+
+        </div>
+
+
+        <div class="about-text">
+
+            <h2>More Than Just Coffee</h2>
+
+            <p>
+                At Brew & Bean, we believe coffee is more than
+                just a drink. It is a moment to relax, connect
+                and enjoy something special.
+            </p>
+
+            <p>
+                We use quality coffee beans and prepare every
+                cup with passion and care.
+            </p>
+
+
+            <div class="numbers">
+
+                <div>
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+
+                <div>
+                    <h3>20+</h3>
+                    <p>Coffee Options</p>
+                </div>
+
+                <div>
+                    <h3>1000+</h3>
+                    <p>Happy Customers</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+
+    <section class="why">
+
+        <h2>Why Choose Us?</h2>
+
+
+        <div class="why-container">
+
+            <div class="why-card">
+
+                <div class="icon">☕</div>
+
+                <h3>Freshly Brewed</h3>
+
+                <p>
+                    Fresh coffee prepared every day.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">🌱</div>
+
+                <h3>Quality Beans</h3>
+
+                <p>
+                    We use high quality coffee beans.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">❤️</div>
+
+                <h3>Made With Love</h3>
+
+                <p>
+                    Every cup is made with care.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">⚡</div>
+
+                <h3>Quick Service</h3>
+
+                <p>
+                    Fast service for our customers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+        <div class="contact-info">
+
+            <h2>Come Visit Us</h2>
+
+            <p>
+                We would love to welcome you to Brew & Bean.
+            </p>
+
+            <p>📍 Amman, Jordan</p>
+
+            <p>📞 +962 7 9000 0000</p>
+
+            <p>✉️ hello@brewandbean.com</p>
+
+        </div>
+
+
+        <form onsubmit="sendMessage(event)">
+
+            <h2>Contact Us</h2>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+
+     <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+
+                    <span class="logo-icon">
+                        ☕
+                    </span>
+
+                    Brew & Bean
+
+                </a>
+
+                <p>
+                    Fresh coffee, better moments.
+                    Made with passion and served with love.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#menu">Menu</a>
+
+                <a href="#about">About</a>
+
+                <a href="#offers">Offers</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="social">
+
+                <h3>
+                    Follow Us
+                </h3>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                       <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 Brew & Bean.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
